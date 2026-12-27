@@ -1,0 +1,4 @@
+// Local.xcconfig holds DEVELOPMENT_TEAM. It is not in git. See README.md.
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"
+APP_ID = com.team$(DEVELOPMENT_TEAM).glose

@@ -1,0 +1,8 @@
+.DS_Store
+build/
+.build/
+xcuserdata/
+scratch/
+Config/Local.xcconfig
+# 100+ MB, made by tools/build_dictionary.py
+Glose/Resources/*.sqlite*
