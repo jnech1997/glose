@@ -1,6 +1,6 @@
 # Glose
 
-An iPhone app (iOS 26) for people who read in French. Say "Que veut dire louche ?", or spell the word, and read the definition.
+An iPhone app (iOS 26) for people who read in French. Say "Que veut dire hameçon ?", or spell the word, and read the definition.
 
 ## Install on your iPhone
 
@@ -28,8 +28,8 @@ The file is about 300 MB, so it is not in git. The download is about 460 MB. The
 
 - **Mic button**: tap, speak, stop. The app detects the end of your speech.
 - **Lecture**: the mic stays on until you stop it. The app answers only questions such as "Que veut dire…".
-- **Context**: "Que veut dire louche dans la phrase cette affaire est louche".
-- **Spelling**: "Ça s'écrit L, O, U, C, H, E". You do not need to say the accents.
+- **Context**: "Que veut dire hameçon dans la phrase il a mordu à l'hameçon".
+- **Spelling**: "Ça s'écrit H, A, M, E, C, O, N". You do not need to say the accents.
 - **End word**: say "cherche" after the last letter to search at once. Without it, the app waits 3.5 seconds after a letter.
 - **Correction**: edit the text field, then press Search.
 - **Action Button**: Settings > Action Button > Controls (or Shortcut) > Que veut dire…
@@ -51,7 +51,7 @@ The file is about 300 MB, so it is not in git. The download is about 460 MB. The
 
 Run the tests: `cd GloseKit && swift test`. The dictionary tests are skipped if the dictionary does not exist.
 
-In a debug build, the launch argument `-query "louche"` opens an entry, and `-listen YES` starts a reading session.
+In a debug build, the launch argument `-query "hameçon"` opens an entry, and `-listen YES` starts a reading session.
 
 ## Data licence
 
